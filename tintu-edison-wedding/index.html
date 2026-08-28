@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tintu Simon & Edison Benjamine | Royal Christian Wedding Invitation</title>
+
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description"
+    content="By the grace of God, Tintu Simon & Edison Benjamine cordially invite you to celebrate their Holy Matrimony on 1 October 2026 at St. Antony's Forane Church, Valiyathura, Thiruvananthapuram.">
+  <meta name="keywords"
+    content="Tintu Simon, Edison Benjamine, Wedding Invitation, Kerala Christian Wedding, St. Antony's Forane Church, Valiyathura, Thiruvananthapuram, Holy Matrimony">
+  <meta name="author" content="Tintu Simon & Edison Benjamine">
+  <meta property="og:title" content="Tintu Simon & Edison Benjamine | Royal Christian Wedding Invitation">
+  <meta property="og:description"
+    content="Celebrate the sacred union of Holy Matrimony on 1 October 2026 at St. Antony's Forane Church, Valiyathura.">
+  <meta property="og:image" content="assets/images/hero-couple.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FAF7F2">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/cross-ornament.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&family=Noto+Serif+Malayalam:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Schema.org JSON-LD Structured Data for Wedding Event -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Holy Matrimony of Tintu Simon & Edison Benjamine",
+    "startDate": "2026-10-01T11:30:00+05:30",
+    "endDate": "2026-10-01T15:30:00+05:30",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "St. Antony's Forane Church, Valiyathura",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "FW8G+563, Unnamed Road, Vallakkadavu",
+        "addressLocality": "Thiruvananthapuram",
+        "addressRegion": "Kerala",
+        "postalCode": "695008",
+        "addressCountry": "IN"
+      }
+    },
+    "description": "The sacred union of Holy Matrimony between Tintu Simon and Edison Benjamine."
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- Floating Particles Canvas (Rose Petals & Golden Stardust) -->
+  <canvas id="particles-canvas"></canvas>
+
+
+
+  <!-- 1. ROYAL 3D WEDDING CARD & WAX SEAL OPENING EXPERIENCE -->
+  <div id="envelope-overlay" class="envelope-overlay" aria-label="Open wedding card invitation">
+    <div class="card-scene-container">
+      <div id="wedding-card-3d" class="wedding-card-3d">
+
+        <!-- Luxury Card Outer Cover -->
+        <div class="royal-card-wrapper">
+          <div class="card-filigree-border"></div>
+
+          <!-- Cover Content - Fully Visible on Cover -->
+          <div class="card-cover-content">
+            <img src="assets/images/cross-ornament.svg" alt="Golden Christian Cross" class="envelope-cross-icon">
+            <p class="envelope-blessing-text" data-i18n="env_blessing">With the Blessings of God and Our Families</p>
+            <h2 class="envelope-couple-names gold-shimmer" data-i18n="env_names">Tintu Simon & Edison Benjamine</h2>
+            <div class="envelope-dates-badge">
+              <span>💍 27 September</span>
+              <span class="dates-divider">✝</span>
+              <span>⛪ 1 October 2026</span>
+            </div>
+          </div>
+
+          <!-- Golden Decorative Ribbon Band & Royal Wax Seal -->
+          <div class="card-ribbon-band">
+            <div class="ribbon-line"></div>
+            <div class="envelope-seal-wrapper">
+              <div class="wax-seal-pulse-ring"></div>
+              <button id="wax-seal-btn" class="wax-seal-btn" title="Open Wedding Invitation Card" aria-label="Open Wedding Invitation Card">
+                <img src="assets/images/monogram-crest.svg" alt="Wax Seal Crest" class="wax-seal-crest-img">
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Interactive Opening Prompt -->
+      <div class="touch-to-open-prompt">
+        <div class="seal-tap-indicator">
+          <span class="touch-icon">👆</span>
+          <span class="touch-text gold-text-gradient" data-i18n="env_instruction">Tap Here</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. STICKY LUXURY NAVIGATION -->
+  <nav id="navbar" class="navbar">
+    <div class="container navbar-container">
+      <a href="#home" class="nav-brand">
+        <img src="assets/images/monogram-crest.svg" alt="T & E Monogram" class="nav-monogram-img">
+        <span class="nav-brand-text">Tintu <span>&</span> Edison</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+        <li><a href="#countdown" class="nav-link" data-i18n="nav_countdown">Countdown</a></li>
+        <li><a href="#scripture" class="nav-link" data-i18n="nav_scripture">Scripture</a></li>
+        <li><a href="#events" class="nav-link" data-i18n="nav_events">Events</a></li>
+        <li><a href="#venue" class="nav-link" data-i18n="nav_venue">Venue</a></li>
+        <li><a href="#wishes" class="nav-link" data-i18n="nav_wishes">Guest Wishes</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- 3-Line Hamburger Button for Mobile -->
+        <button id="mobile-nav-toggle" class="mobile-nav-toggle" aria-label="Open Mobile Menu"
+          title="Open Navigation Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Sidebar Drawer Backdrop -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop"></div>
+
+  <!-- Mobile App-Style Side Drawer (3-Line Menu) -->
+  <aside id="mobile-sidebar" class="mobile-sidebar" aria-label="Mobile Navigation Menu">
+    <div class="mobile-sidebar-header">
+      <div class="sidebar-brand">
+        <img src="assets/images/monogram-crest.svg" alt="T & E Monogram" class="sidebar-monogram">
+        <div class="sidebar-brand-text">
+          <span class="sidebar-title">Tintu <span>&</span> Edison</span>
+          <span class="sidebar-sub">Royal Wedding</span>
+        </div>
+      </div>
+      <button id="mobile-drawer-close" class="mobile-drawer-close" aria-label="Close Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="mobile-sidebar-divider"></div>
+
+    <ul class="mobile-nav-list">
+      <li>
+        <a href="#home" class="mobile-nav-item active">
+          <i class="fa-solid fa-house nav-icon"></i>
+          <span data-i18n="nav_home">Home</span>
+        </a>
+      </li>
+      <li>
+        <a href="#countdown" class="mobile-nav-item">
+          <i class="fa-solid fa-hourglass-half nav-icon"></i>
+          <span data-i18n="nav_countdown">Countdown</span>
+        </a>
+      </li>
+      <li>
+        <a href="#scripture" class="mobile-nav-item">
+          <i class="fa-solid fa-book-bible nav-icon"></i>
+          <span data-i18n="nav_scripture">Scripture</span>
+        </a>
+      </li>
+      <li>
+        <a href="#events" class="mobile-nav-item">
+          <i class="fa-solid fa-calendar-check nav-icon"></i>
+          <span data-i18n="nav_events">Events</span>
+        </a>
+      </li>
+      <li>
+        <a href="#venue" class="mobile-nav-item">
+          <i class="fa-solid fa-church nav-icon"></i>
+          <span data-i18n="nav_venue">Venue</span>
+        </a>
+      </li>
+      <li>
+        <a href="#wishes" class="mobile-nav-item">
+          <i class="fa-solid fa-comments nav-icon"></i>
+          <span data-i18n="nav_wishes">Guest Wishes</span>
+        </a>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- 3. AMBIENT BACKGROUND MUSIC PLAYER WIDGET -->
+  <div id="audio-player-widget" class="audio-player-widget">
+    <button id="music-toggle-btn" class="music-toggle-btn" title="Play/Pause Background Music">
+      <i class="fa-solid fa-music"></i>
+    </button>
+    <div class="equalizer-bars">
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+    </div>
+    <span class="audio-track-label">Wedding Hymn</span>
+  </div>
+
+  <!-- 4. HERO SECTION -->
+  <header id="home" class="hero-section">
+    <div class="hero-overlay-glow"></div>
+    <div class="container hero-content">
+      <img src="assets/images/cross-ornament.svg" alt="Golden Cross" class="hero-cross" data-reveal>
+
+      <p class="hero-invocation gold-text-gradient" data-i18n="hero_invocation" data-reveal data-reveal-delay="100">By
+        the Grace of God</p>
+      <p class="hero-invitation-sub" data-i18n="hero_invitation_sub" data-reveal data-reveal-delay="200">Together with
+        their families</p>
+
+      <h1 class="hero-couple-names gold-shimmer" data-reveal data-reveal-delay="300">
+        <span class="hero-name-line">Tintu Simon</span>
+        <span class="hero-cross-separator">✝</span>
+        <span class="hero-name-line">Edison Benjamine</span>
+      </h1>
+
+      <p class="hero-sacred-verse" data-i18n="hero_invitation_text" data-reveal data-reveal-delay="400">
+        joyfully invite you to celebrate the sacred union of Holy Matrimony.
+      </p>
+
+      <!-- Save The Date Cards -->
+      <div class="hero-event-badges" data-reveal data-reveal-delay="500">
+        <div class="hero-badge-card">
+          <span class="badge-icon">💍</span>
+          <div>
+            <span class="badge-title" data-i18n="hero_engagement_title">Engagement Ceremony</span>
+            <span class="badge-date" data-i18n="hero_engagement_date">27 September 2026</span>
+          </div>
+        </div>
+        <div class="hero-badge-card">
+          <span class="badge-icon">⛪</span>
+          <div>
+            <span class="badge-title" data-i18n="hero_wedding_title">Holy Matrimony</span>
+            <span class="badge-date" data-i18n="hero_wedding_date">1 October 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="hero-actions" data-reveal data-reveal-delay="600">
+        <a href="#events" class="btn btn-outline-gold" data-i18n="btn_hero_events">
+          <i class="fa-solid fa-calendar-check"></i> Wedding Events
+        </a>
+        <a href="#venue" class="btn btn-outline-gold" data-i18n="btn_hero_directions">
+          <i class="fa-solid fa-location-dot"></i> Church Location
+        </a>
+        <button id="church-bell-btn" class="btn btn-outline-gold" title="Play Church Bell Chime">
+          <i class="fa-solid fa-bell"></i> Church Bell Chime
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 5. DUAL LUXURY COUNTDOWN SECTION -->
+  <section id="countdown" class="section-padding countdown-section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag" data-i18n="countdown_tag">Counting the Moments</span>
+        <h2 class="section-title" data-i18n="countdown_title">Dual Celebration Countdown</h2>
+        <p class="section-subtitle" data-i18n="countdown_subtitle">Every second brings us closer to the beginning of our
+          forever.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="countdown-grid">
+        <!-- 1. Engagement Countdown -->
+        <div class="countdown-card glass-card gold-ornate-frame" data-reveal data-reveal-delay="100">
+          <div class="countdown-card-header">
+            <span class="countdown-event-type" data-i18n="eng_tag">💍 Sacred Engagement</span>
+            <h3 class="countdown-event-title" data-i18n="hero_engagement_title">Engagement Ceremony</h3>
+            <p class="countdown-event-time" data-i18n="eng_time">Sunday, 27 September 2026 • 11:30 AM IST</p>
+          </div>
+
+          <div id="eng-status-banner" class="countdown-status-banner" data-i18n="eng_complete_msg">
+            💍 Today is the Engagement Ceremony of Tintu & Edison Benjamine
+          </div>
+
+          <div id="eng-timer-units" class="countdown-timer-units">
+            <div class="timer-box">
+              <span id="eng-days" class="timer-number">00</span>
+              <span class="timer-label" data-i18n="timer_days">Days</span>
+            </div>
+            <div class="timer-box">
+              <span id="eng-hours" class="timer-number">00</span>
+              <span class="timer-label" data-i18n="timer_hours">Hours</span>
+            </div>
+            <div class="timer-box">
+              <span id="eng-mins" class="timer-number">00</span>
+              <span class="timer-label" data-i18n="timer_minutes">Minutes</span>
+            </div>
+            <div class="timer-box">
+              <span id="eng-secs" class="timer-number">00</span>
+              <span class="timer-label" data-i18n="timer_seconds">Seconds</span>
+            </div>
+          </div>
+
+
+        </div>
+
+        <!-- 2. Holy Matrimony Countdown -->
+        <div class="countdown-card glass-card gold-ornate-frame" data-reveal data-reveal-delay="200">
+          <div class="countdown-card-header">
+            <span class="countdown-event-type" data-i18n="wed_tag">⛪ Holy Matrimony</span>
+            <h3 class="countdown-event-title" data-i18n="hero_wedding_title">Holy Matrimony</h3>
+            <p class="countdown-event-time" data-i18n="wed_time">Thursday, 1 October 2026 • 11:30 AM IST</p>
+          </div>
+
+          <div id="wed-status-banner" class="countdown-status-banner" data-i18n="wed_complete_msg">
+            🎉 Today is the Wedding Day of Tintu & Edison Benjamine
+          </div>
+
+          <div id="wed-timer-units" class="countdown-timer-units">
+            <div class="timer-box">
+              <span id="wed-days" class="timer-number">00</span>
+              <span class="timer-label" data-i18n="timer_days">Days</span>
+            </div>
+            <div class="timer-box">
+              <span id="wed-hours" class="timer-number">00</span>
+              <span class="timer-label" data-i18n="timer_hours">Hours</span>
+            </div>
+            <div class="timer-box">
+              <span id="wed-mins" class="timer-number">00</span>
+              <span class="timer-label" data-i18n="timer_minutes">Minutes</span>
+            </div>
+            <div class="timer-box">
+              <span id="wed-secs" class="timer-number">00</span>
+              <span class="timer-label" data-i18n="timer_seconds">Seconds</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. WELCOME & BLESSINGS SECTION -->
+  <section class="section-padding welcome-section">
+    <div class="container container-narrow">
+      <div class="welcome-card-inner glass-card gold-ornate-frame" data-reveal>
+        <img src="assets/images/monogram-crest.svg" alt="Monogram Crest" class="welcome-crest">
+        <span class="section-tag" data-i18n="welcome_tag">Blessings & Joy</span>
+        <h2 class="section-title" data-i18n="welcome_title">Welcome to Our Celebration</h2>
+        <div class="section-divider"></div>
+        <br>
+        <p class="welcome-lead" data-i18n="welcome_lead">
+          "By the grace of God and with the blessings of our families, we invite you to witness and celebrate the
+          beginning of our new life together. Your presence, prayers, and blessings will make our joy complete."
+        </p>
+        <p class="welcome-quote gold-text-gradient" data-i18n="welcome_quote">
+          Two hearts united in faith, blessed by God's eternal love.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. BIBLE VERSE & CATHEDRAL SECTION -->
+  <section id="scripture" class="section-padding scripture-section">
+    <div class="container">
+      <div class="cathedral-arch-container" data-reveal>
+        <img src="assets/images/cross-ornament.svg" alt="Luminous Cross" class="cathedral-cross-glow">
+        <span class="section-tag"
+          style="background: rgba(212,175,55,0.15); color: #F7E5A9; border-color: rgba(212,175,55,0.4);"
+          data-i18n="scripture_tag">Holy Scripture</span>
+        <h2 class="section-title" data-i18n="scripture_title">Words of Divine Grace</h2>
+
+        <p id="active-scripture-quote" class="scripture-quote-text" data-i18n="scripture_quote_1">
+          "Love is patient, love is kind. It does not envy, it does not boast, it is not proud. It does not dishonor
+          others, it is not self-seeking, it is not easily angered, it keeps no record of wrongs."
+        </p>
+        <span id="active-scripture-ref" class="scripture-reference" data-i18n="scripture_ref_1">1 Corinthians
+          13:4-5</span>
+
+        <div class="scripture-tabs">
+          <button class="scripture-tab-btn active" data-scripture="1">1 Corinthians 13:4</button>
+          <button class="scripture-tab-btn" data-scripture="2">Ecclesiastes 4:12</button>
+          <button class="scripture-tab-btn" data-scripture="3">Colossians 3:14</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- 9. EVENTS & PROGRAM SCHEDULE -->
+  <section id="events" class="section-padding events-section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag" data-i18n="events_tag">Program Schedule</span>
+        <h2 class="section-title" data-i18n="events_title">The Wedding Festivities</h2>
+        <p class="section-subtitle" data-i18n="events_subtitle">Join us in celebrating every sacred milestone of our
+          union.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="events-grid">
+        <!-- Event Card 1: Engagement -->
+        <div class="event-luxury-card glass-card gold-ornate-frame" data-reveal data-reveal-delay="100">
+          <div class="event-ribbon">Part I</div>
+          <div class="event-icon-circle">💍</div>
+          <span class="event-card-type" data-i18n="hero_engagement_title">Engagement Ceremony</span>
+          <h3 class="event-card-name" data-i18n="event_1_name">Sacred Ring Exchange</h3>
+
+          <div class="event-info-rows">
+            <div class="event-info-row">
+              <i class="fa-solid fa-calendar-day event-info-icon"></i>
+              <div>
+                <span class="event-info-label">Date</span>
+                <span class="event-info-value" data-i18n="event_1_date">27 September 2026</span>
+              </div>
+            </div>
+            <div class="event-info-row">
+              <i class="fa-solid fa-clock event-info-icon"></i>
+              <div>
+                <span class="event-info-label">Time</span>
+                <span class="event-info-value" data-i18n="event_1_time">11:30 AM IST</span>
+              </div>
+            </div>
+            <div class="event-info-row">
+              <i class="fa-solid fa-church event-info-icon"></i>
+              <div>
+                <span class="event-info-label">Location</span>
+                <span class="event-info-value" data-i18n="event_1_venue">St. Antony's Roman Catholic Church</span>
+              </div>
+            </div>
+          </div>
+
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 24px;" data-i18n="event_1_desc">
+            Sacred exchange of rings and official announcement of Holy Matrimony followed by celebratory lunch.
+          </p>
+        </div>
+
+        <!-- Event Card 2: Holy Matrimony -->
+        <div class="event-luxury-card glass-card gold-ornate-frame" data-reveal data-reveal-delay="200">
+          <div class="event-ribbon">Part II</div>
+          <div class="event-icon-circle">⛪</div>
+          <span class="event-card-type" data-i18n="hero_wedding_title">Holy Matrimony</span>
+          <h3 class="event-card-name" data-i18n="event_2_name">Nuptial Mass & Reception</h3>
+
+          <div class="event-info-rows">
+            <div class="event-info-row">
+              <i class="fa-solid fa-calendar-day event-info-icon"></i>
+              <div>
+                <span class="event-info-label">Date</span>
+                <span class="event-info-value" data-i18n="event_2_date">1 October 2026</span>
+              </div>
+            </div>
+            <div class="event-info-row">
+              <i class="fa-solid fa-clock event-info-icon"></i>
+              <div>
+                <span class="event-info-label">Time</span>
+                <span class="event-info-value" data-i18n="event_2_time">11:30 AM IST</span>
+              </div>
+            </div>
+            <div class="event-info-row">
+              <i class="fa-solid fa-church event-info-icon"></i>
+              <div>
+                <span class="event-info-label">Venue</span>
+                <span class="event-info-value" data-i18n="event_2_venue">St. Antony's Forane Church, Valiyathura</span>
+              </div>
+            </div>
+          </div>
+
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 24px;" data-i18n="event_2_desc">
+            Sacred Nuptial Mass and exchange of matrimonial vows, followed by wedding reception & feast.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. VENUE & TRAVEL CONCIERGE -->
+  <section id="venue" class="section-padding venue-section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag" data-i18n="venue_tag">Location & Directions</span>
+        <h2 class="section-title" data-i18n="venue_title">Ceremony Venues & Directions</h2>
+        <p class="section-subtitle" data-i18n="venue_subtitle">Guidance and interactive route maps to our sacred celebration locations.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- 1. Engagement Venue Card -->
+      <div class="venue-container-card" data-reveal style="margin-bottom: 44px;">
+        <div class="venue-info-pane">
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+            <span style="font-size: 1.6rem;">💍</span>
+            <span class="countdown-event-type" style="margin-bottom: 0;" data-i18n="eng_tag">Sacred Engagement Venue</span>
+          </div>
+          <h3 class="venue-church-title" data-i18n="venue_eng_title">St. Antony's Roman Catholic Church</h3>
+          <p class="venue-church-sub" data-i18n="venue_eng_sub">Engagement Ceremony • Sunday, 27 September 2026</p>
+
+          <div class="venue-address-box">
+            <strong data-i18n="venue_address_title">Church Address:</strong><br>
+            <span data-i18n="venue_eng_address">St. Antony's Roman Catholic Church</span>
+          </div>
+
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="https://maps.app.goo.gl/Dmm1nQgtYtWcAZCRA"
+              target="_blank" rel="noopener noreferrer" class="btn btn-gold" data-i18n="btn_get_directions">
+              <i class="fa-solid fa-diamond-turn-right"></i> Open in Google Maps
+            </a>
+            <a href="https://maps.apple.com/?q=St.+Antony's+Roman+Catholic+Church"
+              target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold" data-i18n="btn_apple_maps">
+              <i class="fa-brands fa-apple"></i> Apple Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="venue-map-pane">
+          <iframe
+            src="https://maps.google.com/maps?q=St.+Antony%27s+Roman+Catholic+Church&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="St. Antony's Roman Catholic Church Engagement Location Map">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- 2. Holy Matrimony Venue Card -->
+      <div class="venue-container-card" data-reveal>
+        <div class="venue-info-pane">
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+            <span style="font-size: 1.6rem;">⛪</span>
+            <span class="countdown-event-type" style="margin-bottom: 0;" data-i18n="wed_tag">Holy Matrimony Venue</span>
+          </div>
+          <h3 class="venue-church-title" data-i18n="venue_wed_title">St. Antony's Forane Church</h3>
+          <p class="venue-church-sub" data-i18n="venue_wed_sub">Valiyathura, Thiruvananthapuram, Kerala • 1 October 2026</p>
+
+          <div class="venue-address-box">
+            <strong data-i18n="venue_address_title">Church Address:</strong><br>
+            <span data-i18n="venue_address">FW8G+563, Unnamed Road, Vallakkadavu, Thiruvananthapuram, Kerala
+              695008</span>
+          </div>
+
+          <div class="venue-travel-guide">
+            <div class="travel-guide-item">
+              <span class="travel-guide-title"><i class="fa-solid fa-plane"></i> Airport</span>
+              <span class="travel-guide-dist" data-i18n="venue_trv_air">TRV: 2.5 km (8 mins)</span>
+            </div>
+            <div class="travel-guide-item">
+              <span class="travel-guide-title"><i class="fa-solid fa-train"></i> Railway</span>
+              <span class="travel-guide-dist" data-i18n="venue_railway">Central: 6 km (15 mins)</span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="https://maps.google.com/?q=St.+Anthony's+Forane+Church,+Valiyathura,+Thiruvananthapuram"
+              target="_blank" rel="noopener noreferrer" class="btn btn-gold" data-i18n="btn_get_directions">
+              <i class="fa-solid fa-diamond-turn-right"></i> Open in Google Maps
+            </a>
+            <a href="https://maps.apple.com/?q=St.+Anthony's+Forane+Church,+Valiyathura,+Thiruvananthapuram"
+              target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold" data-i18n="btn_apple_maps">
+              <i class="fa-brands fa-apple"></i> Apple Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="venue-map-pane">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3946.0683693245455!2d76.92004247590856!3d8.472778691568218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05bbf48408a287%3A0xe100913f01f01691!2sSt.%20Anthony's%20Forane%20Church%2C%20Valiyathura!5e0!3m2!1sen!2sin!4v1724330000000!5m2!1sen!2sin"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="St. Antony's Forane Church Valiyathura Location Map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- 13. GUEST WISHES & BLESSINGS WALL -->
+  <section id="wishes" class="section-padding wishes-section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag" data-i18n="wishes_tag">Guestbook</span>
+        <h2 class="section-title" data-i18n="wishes_title">Blessings & Wishes Wall</h2>
+        <p class="section-subtitle" data-i18n="wishes_subtitle">Leave your heartfelt prayers and congratulations for
+          Tintu & Edison Benjamine.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Add Wish Input Card -->
+      <div class="wishes-input-card glass-card gold-ornate-frame" data-reveal>
+        <form id="wish-submit-form">
+          <div style="display: flex; flex-direction: column; gap: 14px;">
+            <input type="text" id="wish-name-input" class="form-input" placeholder="Your Name" required
+              data-i18n="wishes_input_name">
+            <textarea id="wish-message-input" class="form-textarea" rows="3"
+              placeholder="Write your blessings or congratulatory message..." required
+              data-i18n="wishes_input_msg"></textarea>
+            <div style="text-align: right;">
+              <button type="submit" class="btn btn-gold" data-i18n="btn_post_wish">
+                <i class="fa-solid fa-heart"></i> Send Blessings ❤️
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- Wishes List Container -->
+      <div id="wishes-masonry-container" class="wishes-masonry-grid" data-reveal>
+        <!-- Dynamic Cards populated by wishes.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 14. FAMILY CONTACT SECTION -->
+  <section class="section-padding family-section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag" data-i18n="family_tag">Cordially Inviting Families</span>
+        <h2 class="section-title" data-i18n="family_title">Family Contacts & Concierge</h2>
+        <p class="section-subtitle" data-i18n="family_subtitle">Please reach out to our family coordinators for any
+          travel or accommodation assistance.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="contacts-grid">
+        <!-- Bride's Family -->
+        <div class="contact-luxury-card glass-card gold-ornate-frame" data-reveal data-reveal-delay="100">
+          <span class="family-title-badge" data-i18n="family_bride_badge">Bride's Family</span>
+          <h3 class="family-surname" data-i18n="family_bride_name">Simon Family</h3>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">
+            For guest inquiries, guidance & hospitality:
+          </p>
+          <div class="contact-buttons-cluster">
+            <a href="tel:+919072812173" class="btn btn-outline-gold" style="padding: 10px 20px; font-size: 0.82rem;">
+              <i class="fa-solid fa-phone"></i> <span data-i18n="btn_call">Call</span>
+            </a>
+            <a href="https://wa.me/919072812173?text=Hello%2C%20regarding%20Tintu%20%26%20Edison's%20Wedding"
+              target="_blank" rel="noopener noreferrer" class="btn btn-emerald"
+              style="padding: 10px 20px; font-size: 0.82rem;">
+              <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_whatsapp">WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Groom's Family -->
+        <div class="contact-luxury-card glass-card gold-ornate-frame" data-reveal data-reveal-delay="200">
+          <span class="family-title-badge" data-i18n="family_groom_badge">Groom's Family</span>
+          <h3 class="family-surname" data-i18n="family_groom_name">Benjamin Family</h3>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">
+            For travel coordination & venue assistance:
+          </p>
+          <div class="contact-buttons-cluster">
+            <a href="tel:+97433659089" class="btn btn-outline-gold" style="padding: 10px 20px; font-size: 0.82rem;">
+              <i class="fa-solid fa-phone"></i> <span data-i18n="btn_call">Call</span>
+            </a>
+            <a href="https://wa.me/97433659089?text=Hello%2C%20regarding%20Tintu%20%26%20Edison's%20Wedding"
+              target="_blank" rel="noopener noreferrer" class="btn btn-emerald"
+              style="padding: 10px 20px; font-size: 0.82rem;">
+              <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btn_whatsapp">WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 16. LUXURY FOOTER -->
+  <footer class="luxury-footer">
+    <div class="container">
+      <img src="assets/images/cross-ornament.svg" alt="Christian Cross" class="footer-cross">
+      <h2 class="footer-names">Tintu Simon <span style="color: #D4AF37;">❤️</span> Edison Benjamine</h2>
+      <p class="footer-gratitude" data-i18n="footer_gratitude">
+        "Thank you for celebrating our special day with us. Your prayers are our greatest treasure."
+      </p>
+      <div class="section-divider" style="filter: brightness(2);"></div>
+      <p class="footer-credits" data-i18n="footer_copy">
+        © 2026 Tintu Simon & Edison Benjamine Wedding. Crafted with faith, love and joy.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Core JavaScript Modules -->
+  <script src="js/translations.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/audio-player.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/rsvp.js"></script>
+  <!-- Firebase SDK (Real-time shared Guest Wishes Wall) -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+  <!-- Clear any stale sample wishes from old localStorage so only real wishes show -->
+  <script>
+    try { localStorage.removeItem('tintu_edison_guest_wishes'); } catch (e) { }
+  </script>
+  <script src="js/wishes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 60" width="500" height="60">
+  <defs>
+    <linearGradient id="goldDiv" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0" />
+      <stop offset="25%" stop-color="#D4AF37" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#FFF0BE" stop-opacity="1" />
+      <stop offset="75%" stop-color="#D4AF37" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="solidGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BF953F"/>
+      <stop offset="50%" stop-color="#FCF6BA"/>
+      <stop offset="100%" stop-color="#AA771C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Horizontal Fine Lines -->
+  <line x1="20" y1="30" x2="210" y2="30" stroke="url(#goldDiv)" stroke-width="1.2"/>
+  <line x1="290" y1="30" x2="480" y2="30" stroke="url(#goldDiv)" stroke-width="1.2"/>
+
+  <!-- Left Swirls -->
+  <path d="M 210 30 C 220 30 226 24 232 20 C 238 16 242 22 238 28 C 235 32 228 34 220 34" fill="none" stroke="url(#solidGold)" stroke-width="1.2"/>
+  <circle cx="218" cy="22" r="1.5" fill="url(#solidGold)"/>
+  <circle cx="228" cy="18" r="2" fill="url(#solidGold)"/>
+
+  <!-- Right Swirls -->
+  <path d="M 290 30 C 280 30 274 24 268 20 C 262 16 258 22 262 28 C 265 32 272 34 280 34" fill="none" stroke="url(#solidGold)" stroke-width="1.2"/>
+  <circle cx="282" cy="22" r="1.5" fill="url(#solidGold)"/>
+  <circle cx="272" cy="18" r="2" fill="url(#solidGold)"/>
+
+  <!-- Center Cross & Diamond Motif -->
+  <g transform="translate(250, 30)">
+    <!-- Center Cross -->
+    <path d="M -2 -14 L 2 -14 L 2 -4 L 10 -4 L 10 0 L 2 0 L 2 14 L -2 14 L -2 0 L -10 0 L -10 -4 L -2 -4 Z" fill="url(#solidGold)"/>
+    <circle cx="0" cy="-17" r="1.5" fill="url(#solidGold)"/>
+    <circle cx="13" cy="-2" r="1.5" fill="url(#solidGold)"/>
+    <circle cx="-13" cy="-2" r="1.5" fill="url(#solidGold)"/>
+    <circle cx="0" cy="17" r="1.5" fill="url(#solidGold)"/>
+    <!-- Halo Ring -->
+    <circle cx="0" cy="-2" r="7" fill="none" stroke="url(#solidGold)" stroke-width="0.8" opacity="0.8"/>
+  </g>
+</svg>

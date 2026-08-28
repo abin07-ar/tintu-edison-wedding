@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140" width="100" height="140">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BF953F" />
+      <stop offset="25%" stop-color="#FCF6BA" />
+      <stop offset="50%" stop-color="#B38728" />
+      <stop offset="75%" stop-color="#FBF5B7" />
+      <stop offset="100%" stop-color="#AA771C" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <!-- Background Glow -->
+  <circle cx="50" cy="50" r="32" fill="url(#goldGrad)" opacity="0.15" filter="url(#glow)"/>
+  <!-- Central Cross -->
+  <path d="M 46 15 C 46 12 54 12 54 15 L 54 38 L 78 38 C 81 38 81 46 78 46 L 54 46 L 54 115 C 54 118 46 118 46 115 L 46 46 L 22 46 C 19 46 19 38 22 38 L 46 38 Z" fill="url(#goldGrad)" />
+  <!-- Trefoil Accents -->
+  <circle cx="50" cy="12" r="4.5" fill="url(#goldGrad)"/>
+  <circle cx="18" cy="42" r="4.5" fill="url(#goldGrad)"/>
+  <circle cx="82" cy="42" r="4.5" fill="url(#goldGrad)"/>
+  <circle cx="50" cy="118" r="4.5" fill="url(#goldGrad)"/>
+  <!-- Inner Radiant Halo -->
+  <circle cx="50" cy="42" r="16" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-dasharray="2 3"/>
+  <circle cx="50" cy="42" r="22" fill="none" stroke="url(#goldGrad)" stroke-width="1"/>
+  <!-- Decorative Rays -->
+  <line x1="50" y1="18" x2="50" y2="24" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <line x1="74" y1="42" x2="68" y2="42" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <line x1="26" y1="42" x2="32" y2="42" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <line x1="50" y1="66" x2="50" y2="60" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <!-- Center Star Diamond -->
+  <polygon points="50,37 53,42 50,47 47,42" fill="#FFFFFF" opacity="0.9"/>
+</svg>
